@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alma Zhong</title>
+<meta name="description" content="Alma Zhong — Electrical & Computer Engineering student at Carnegie Mellon University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- top nav -->
+<nav class="navbar">
+  <div class="nav-pill" id="navPill">
+    <a href="#home" class="nav-link nav-home" data-target="home">home.</a>
+    <a href="#projects" class="nav-link" data-target="projects">projects.</a>
+    <a href="#contact" class="nav-link" data-target="contact">contact.</a>
+    <a href="#skills" class="nav-link" data-target="skills">skills.</a>
+    <a href="#leadership" class="nav-link" data-target="leadership">leadership.</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- SLIDE 1 : HOME -->
+  <section id="home" class="slide active">
+    <h1 class="mega-title">ALMA<br>ZHONG</h1>
+  </section>
+
+  <!-- SLIDE 2 : CONTACT (formerly "about") -->
+  <section id="contact" class="slide">
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="section-title">ABOUT<br>ME</h2>
+        <div class="pill-links">
+          <a class="pill-btn" id="linkLinkedin" href="#" target="_blank" rel="noopener">linkedin</a>
+          <a class="pill-btn" id="linkGithub" href="#" target="_blank" rel="noopener">github</a>
+          <a class="pill-btn" id="linkEmail" href="#" >email</a>
+        </div>
+        <p class="body-text">hi, this is <span class="accent">Alma</span>. i'm a third-year <span class="accent">electrical &amp; computer engineering</span> student at <span class="accent">Carnegie Mellon University</span> interested in building across hardware, software, embedded systems, and machine learning.</p>
+        <p class="body-text">i'm a curious and fast learner who enjoys working across interdisciplinary fields. click here to explore my <a href="#projects" class="accent inline-link" data-target="projects">projects</a> and <a href="#skills" class="accent inline-link" data-target="skills">coursework</a>.</p>
+      </div>
+      <div class="about-right">
+        <div class="photo-frame" id="aboutPhotoFrame">
+          <img id="aboutPhoto" src="" alt="Alma Zhong" class="photo-img" style="display:none;">
+          <div class="photo-placeholder" id="aboutPhotoPlaceholder">add photo:<br>assets/images/about.jpg</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDES 3-6 : PROJECTS (carousel) -->
+  <section id="projects" class="slide">
+    <div class="project-carousel">
+      <button class="arrow arrow-left" id="prevProject" aria-label="Previous project">&#8249;</button>
+
+      <div class="project-viewport">
+        <div class="project-track" id="projectTrack">
+
+          <!-- Guitar Hero -->
+          <article class="project-card" data-project="guitar-hero" data-media-type="video" data-video="">
+            <div class="project-left">
+              <h2 class="section-title">GUITAR<br>HERO</h2>
+              <p class="body-text project-desc">LED rhythm machine with custom beat map, physical button and strum logic, hit detection, and score visualization</p>
+            </div>
+            <div class="project-right">
+              <div class="media-frame video-frame" data-video-target>
+                <div class="media-placeholder">add YouTube link for<br>Guitar Hero demo</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Parallel Math -->
+          <article class="project-card" data-project="parallel-math" data-media-type="link" data-github="">
+            <div class="project-left">
+              <h2 class="section-title">PARALLEL<br>MATH</h2>
+              <p class="body-text project-desc">experimentation of cross product computation speedup utilizing NVIDIA CUDA kernel</p>
+            </div>
+            <div class="project-right">
+              <a class="media-frame image-frame clickable-image" data-github-target href="#" target="_blank" rel="noopener">
+                <img class="media-img" src="" alt="Parallel Math" style="display:none;">
+                <div class="media-placeholder">add image + GitHub link for<br>Parallel Math</div>
+                <div class="hover-overlay">view on github &#8599;</div>
+              </a>
+            </div>
+          </article>
+
+          <!-- Krossy Kart -->
+          <article class="project-card" data-project="krossy-kart" data-media-type="video" data-video="">
+            <div class="project-left">
+              <h2 class="section-title">KROSSY<br>KART</h2>
+              <p class="body-text project-desc">infinite world generation with moving objects, collectibles, and power-ups inspired by crossy road and mario kart</p>
+            </div>
+            <div class="project-right">
+              <div class="media-frame video-frame" data-video-target>
+                <div class="media-placeholder">add YouTube link for<br>Krossy Kart demo</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Drink Dispenser -->
+          <article class="project-card" data-project="drink-dispenser" data-media-type="link" data-github="">
+            <div class="project-left">
+              <h2 class="section-title">DRINK<br>DISPENSER</h2>
+              <p class="body-text project-desc">raspberry pi touchscreen gui integrated with multi-servo control system to coordinate liquid dispensing</p>
+            </div>
+            <div class="project-right">
+              <a class="media-frame image-frame clickable-image" data-github-target href="#" target="_blank" rel="noopener">
+                <img class="media-img" src="" alt="Drink Dispenser" style="display:none;">
+                <div class="media-placeholder">add image + GitHub link for<br>Drink Dispenser</div>
+                <div class="hover-overlay">view on github &#8599;</div>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <button class="arrow arrow-right" id="nextProject" aria-label="Next project">&#8250;</button>
+    </div>
+    <div class="domain-pill" id="domainPill">yourdomain.com</div>
+  </section>
+
+  <!-- SLIDE 7 : LEADERSHIP -->
+  <section id="leadership" class="slide">
+    <div class="leadership-grid">
+      <div class="leadership-left">
+        <div class="leadership-block">
+          <h3 class="leadership-heading">College Soccer Player</h3>
+          <p class="body-text">as an NCAA student athlete, i have developed strong communication, collaboration, discipline, and time management both on and off the field.</p>
+        </div>
+        <div class="leadership-block">
+          <h3 class="leadership-heading">Teaching Assistant</h3>
+          <p class="body-text">as a teaching assistant for CMU's electrical and computer engineering department, i've strengthened my technical foundations while learning to communicate complex ideas clearly and effectively to my peers.</p>
+        </div>
+        <h2 class="section-title-wide">LEADERSHIP EXPERIENCE</h2>
+      </div>
+      <div class="leadership-right">
+        <div claxss="photo-frame" id="leadershipPhotoFrame">
+          <img id="leadershipPhoto" src="" alt="Alma Zhong playing soccer" class="photo-img" style="display:none;">
+          <div class="photo-placeholder" id="leadershipPhotoPlaceholder">add photo:<br>assets/images/leadership.jpg</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 8 : SKILLS -->
+  <section id="skills" class="slide">
+    <div class="skills-wrap">
+      <h2 class="section-title-wide">TECHNICAL SKILLS</h2>
+      <p class="body-text skills-intro">super broad. i love the intersection between hardware and software. i am always looking to apply my skills to hands-on work in relevant and innovative technology.</p>
+      <div class="skills-grid">
+        <div class="skills-col">
+          <h4 class="skills-label">relevant coursework</h4>
+          <p class="body-text">embedded systems, parallel computer architecture and programming, digital systems, machine learning, computer systems, analog circuits</p>
+        </div>
+        <div class="skills-col">
+          <h4 class="skills-label">software</h4>
+          <p class="body-text">python, c, c++, java, matlab, assembly (x86/ARM), cuda, linux, git</p>
+        </div>
+        <div class="skills-col">
+          <h4 class="skills-label">hardware</h4>
+          <p class="body-text">analog/digital circuits, systemverilog, raspberry pi, signal generator, oscilloscope, lcr meter, arduino, fpga</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="copyright-bar" id="copyrightBar">&copy; 2026 alma zhong. all rights reserved.</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
