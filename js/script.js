@@ -3,7 +3,7 @@
    your real links, photos, and videos. Everything below reads from here.
    ===================================================================== */
 const CONFIG = {
-  domain: "almazhong2.github.io",     // update to almazhong.com once purchased
+  domain: "almazhong.com",     // update to almazhong.com once purchased
   linkedin: "https://www.linkedin.com/in/almazhong/",
   github: "https://github.com/almazhong2/portfolio",
   email: "almazhong2@gmail.com",
